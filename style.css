@@ -33,7 +33,9 @@ figcaption{font-size:14px;line-height:1.7;color:var(--mute);margin-top:9px;lette
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .pair figcaption{margin-bottom:0}
 .pair img{width:100%;height:360px;object-fit:cover}
-.pair.books img{object-fit:contain;background:#f3f4f0;padding:18px 0}
+.books{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-end;gap:16px;padding:22px;background:#f3f4f0}
+.books img{height:300px;width:auto;max-width:100%;object-fit:contain}
+html:not(.editing) .by:not(:has(span:not(:empty))){display:none}
 .single img{width:100%;max-height:620px;object-fit:cover}
 
 /* 內文 */
@@ -81,8 +83,8 @@ h3{font-size:18px;font-weight:700;margin:1.6em 0 .2em;letter-spacing:.03em}
   h2{font-size:29px}
   .pair{grid-template-columns:1fr}
   .pair img{height:auto;max-height:none}
-  .pair.books{grid-template-columns:1fr 1fr}
-  .pair.books img{padding:10px 0}
+  .books{gap:10px;padding:14px}
+  .books img{height:150px}
   .years li,.months div{grid-template-columns:1fr;gap:2px}
   .pair{gap:22px}
   .say{font-size:25px}
@@ -105,7 +107,8 @@ h3{font-size:18px;font-weight:700;margin:1.6em 0 .2em;letter-spacing:.03em}
   figure{margin:14px 0;break-inside:avoid}
   figcaption{font-size:8.8pt}
   .pair img{height:50mm}
-  .pair.books img{height:50mm;padding:6px 0}
+  .books{padding:10px;gap:10px}
+  .books img{height:44mm}
   .single img{height:68mm;max-height:none;object-fit:cover}
   h2{font-size:20pt;margin:1.4em 0 .4em;break-after:avoid}
   h3{font-size:11pt;break-after:avoid}
@@ -134,4 +137,6 @@ h3{font-size:18px;font-weight:700;margin:1.6em 0 .2em;letter-spacing:.03em}
 .editing [data-path]:hover{background:#f6faf3}
 .editing [data-path]:focus{outline:2px solid var(--leaf);background:#fffbea}
 .editing .foot{padding-bottom:140px}
+.editing [data-path]:empty{display:inline-block;min-width:4em}
+.editing [data-path]:empty::before{content:"（空白）";color:#a3a89f}
 @media print{.bar{display:none}}

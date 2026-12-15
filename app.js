@@ -11,7 +11,7 @@
   "use strict";
 
   const GITHUB_EDIT_URL = "https://github.com/laierin615/salimpo-dateng-story/edit/main/story.json";
-  const DRAFT_KEY = "salimpo-story-draft";
+  const DRAFT_KEY = "salimpo-story-draft-v2";
   const TEXT_TYPES = new Set(["p", "h2", "h3", "years", "months", "say"]);
 
   const HEAD_META = [
@@ -104,7 +104,7 @@
             "<div>" + photo(item) + editableText("figcaption", `${path}.items.${i}.cap`, item.cap) + "</div>").join("") + "</div></figure>");
           break;
         case "books":
-          output.push('<figure class="col"><div class="pair books">' + block.items.map(photo).join("") + "</div>" +
+          output.push('<figure class="wide"><div class="books">' + block.items.map(photo).join("") + "</div>" +
             editableText("figcaption", path + ".cap", block.cap) + "</figure>");
           break;
         case "single":
@@ -411,9 +411,11 @@
         }
       });
 
-      // 上次存檔被打斷時留下的修改
+      // 上次存檔被打斷時留下的修改：版面（段落數與種類）沒變才帶回
       const draft = readDraft();
-      if (isStory(draft) && JSON.stringify(draft.blocks) !== JSON.stringify(saved.blocks)) {
+      const sameLayout = (a, b) => a.blocks.length === b.blocks.length &&
+        a.blocks.every((block, i) => block.type === b.blocks[i].type);
+      if (isStory(draft) && sameLayout(draft, saved) && JSON.stringify(draft.blocks) !== JSON.stringify(saved.blocks)) {
         enterEdit(draft);
       } else {
         clearDraft();
