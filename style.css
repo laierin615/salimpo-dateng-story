@@ -1,0 +1,137 @@
+:root{
+  --paper:#ffffff;
+  --ink:#20231f;
+  --leaf:#2f5b3b;
+  --leaf-tint:#eaf1e6;
+  --kamamit:#b83a26;
+  --mute:#62675f;
+  --rule:#d7dcd2;
+  --hand:"Iansui","Klee One","PingFang TC","Noto Sans CJK TC",serif;
+  --sans:"Noto Sans TC","PingFang TC","Noto Sans CJK TC","Microsoft JhengHei",sans-serif;
+}
+*{box-sizing:border-box}
+html{background:var(--paper);color:var(--ink);-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);font-size:18px;line-height:1.95;letter-spacing:.02em}
+img{display:block;max-width:100%}
+.col{max-width:calc(34em + 44px);margin-inline:auto;padding-inline:22px}
+.wide{max-width:1084px;margin-inline:auto;padding-inline:22px}
+
+/* 標題區 */
+.top{padding-top:72px}
+h1{font-family:var(--hand);font-weight:400;color:var(--leaf);font-size:clamp(50px,10.5vw,92px);line-height:1.14;letter-spacing:.03em;margin:0}
+.nw{display:inline-block}
+.sub{font-weight:500;font-size:22px;line-height:1.6;margin:18px 0 0}
+.stand{font-size:20px;line-height:1.85;color:#3a3e37;margin:22px 0 0}
+.by{font-size:15px;line-height:1.7;color:var(--mute);margin:26px 0 0;padding-top:14px;border-top:1px solid var(--rule)}
+
+/* 照片 */
+figure{margin:44px 0}
+figcaption{font-size:14px;line-height:1.7;color:var(--mute);margin-top:9px;letter-spacing:.01em}
+.lead{margin:44px 0 0}
+.lead img{width:100%;max-height:82vh;object-fit:cover}
+.lead figcaption{max-width:calc(34em + 44px);margin-inline:auto;padding-inline:22px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.pair figcaption{margin-bottom:0}
+.pair img{width:100%;height:360px;object-fit:cover}
+.pair.books img{object-fit:contain;background:#f3f4f0;padding:18px 0}
+.single img{width:100%;max-height:620px;object-fit:cover}
+
+/* 內文 */
+.story{padding:34px 0 24px}
+.story p{margin:0 0 1.15em}
+h2{font-family:var(--hand);font-weight:400;color:var(--leaf);font-size:34px;line-height:1.4;letter-spacing:.04em;margin:2.3em 0 .6em}
+h3{font-size:18px;font-weight:700;margin:1.6em 0 .2em;letter-spacing:.03em}
+.big{font-size:20px;line-height:1.9}
+
+/* 年表與月份 */
+.years,.months{margin:1.4em 0 1.6em;padding:0;list-style:none}
+.years li,.months div{display:grid;grid-template-columns:6.2em minmax(0,1fr);gap:0 1em;padding:14px 0;border-top:1px solid var(--rule)}
+.years li:last-child,.months div:last-child{border-bottom:1px solid var(--rule)}
+.years .yr{color:var(--kamamit);font-weight:500}
+.years b{display:block;font-weight:700}
+.months dt{color:var(--leaf);font-weight:700}
+.months dd{margin:0}
+
+/* 孩子的一句話 */
+.say{font-family:var(--hand);color:var(--leaf);font-size:31px;line-height:1.6;margin:1em 0 1.1em;padding-left:22px;border-left:3px solid var(--kamamit)}
+
+/* 邀請一起規劃 */
+.invite{background:var(--leaf-tint);padding:60px 0 56px;margin-top:40px}
+.invite h2{margin-top:0}
+.invite p{margin:0 0 1.1em}
+.q{counter-reset:q;list-style:none;margin:1.2em 0 1.4em;padding:0}
+.q li{counter-increment:q;position:relative;padding:10px 0 10px 2.3em;border-top:1px solid #cdd8c7;font-weight:500}
+.q li:last-child{border-bottom:1px solid #cdd8c7}
+.q li::before{content:counter(q);position:absolute;left:0;top:10px;color:var(--kamamit);font-weight:700}
+.invite ul{margin:.2em 0 1.2em;padding-left:1.3em}
+.invite ul li{margin:.25em 0}
+
+/* 結尾 */
+.close{padding-top:48px}
+.last{font-family:var(--hand);color:var(--leaf);font-size:38px;line-height:1.5;margin:1.2em 0 0}
+.foot{font-size:13.5px;line-height:1.8;color:var(--mute);padding-top:28px;padding-bottom:56px;margin-top:56px}
+.foot p:first-child{padding-top:20px;border-top:1px solid var(--rule)}
+.foot p{margin:0}
+
+@media (max-width:640px){
+  body{font-size:17px}
+  .top{padding-top:44px}
+  .sub{font-size:19px}
+  .stand,.big{font-size:18px}
+  h2{font-size:29px}
+  .pair{grid-template-columns:1fr}
+  .pair img{height:auto;max-height:none}
+  .pair.books{grid-template-columns:1fr 1fr}
+  .pair.books img{padding:10px 0}
+  .years li,.months div{grid-template-columns:1fr;gap:2px}
+  .pair{gap:22px}
+  .say{font-size:25px}
+  .last{font-size:26px}
+}
+
+@page{size:A4;margin:15mm 17mm 16mm}
+@media print{
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body{font-size:10.6pt;line-height:1.85}
+  .col,.wide,.lead figcaption{max-width:none;padding-inline:0}
+  .top{padding-top:0}
+  h1{font-size:44pt}
+  .sub{font-size:14pt;margin-top:8px}
+  .stand{font-size:12pt;margin-top:10px}
+  .by{font-size:9.5pt;margin-top:12px}
+  .lead{margin-top:16px}
+  .lead img{max-height:none;height:84mm}
+  .big{font-size:11.6pt}
+  figure{margin:14px 0;break-inside:avoid}
+  figcaption{font-size:8.8pt}
+  .pair img{height:50mm}
+  .pair.books img{height:50mm;padding:6px 0}
+  .single img{height:68mm;max-height:none;object-fit:cover}
+  h2{font-size:20pt;margin:1.4em 0 .4em;break-after:avoid}
+  h3{font-size:11pt;break-after:avoid}
+  .years li,.months div,.q li{break-inside:avoid;padding:7px 0}
+  .say{font-size:17pt}
+  .invite{padding:12mm 9mm;margin-top:20px;break-inside:avoid}
+  .q li{padding-left:2em}
+  .q li::before{top:7px}
+  .close{padding-top:18px}
+  .last{font-size:22pt}
+  .foot{font-size:8.5pt;padding:0;margin-top:22px}
+  .foot p:first-child{padding-top:8px}
+  .story{padding-top:10px}
+}
+
+/* 改字模式（只在 claude.ai 上、可修改的人看得到） */
+.bar{position:fixed;right:16px;bottom:16px;z-index:10;display:flex;flex-wrap:wrap;align-items:center;gap:8px;max-width:calc(100vw - 32px);padding:10px;background:#fff;border:1px solid var(--rule);border-radius:10px;box-shadow:0 4px 18px rgba(32,35,31,.14);font-size:15px;line-height:1.5}
+.bar button{min-height:44px;padding:0 16px;font:inherit;font-weight:500;border-radius:8px;border:1px solid var(--leaf);background:#fff;color:var(--leaf);cursor:pointer}
+.bar button.main{background:var(--leaf);color:#fff}
+.bar button:disabled{opacity:.45;cursor:default}
+.bar button:focus-visible,.bar a:focus-visible{outline:3px solid var(--kamamit);outline-offset:2px}
+.bar .msg{flex:1 1 14em;color:var(--mute);font-size:14px}
+.bar .msg a{color:var(--leaf)}
+.bar textarea{flex-basis:100%;height:120px;font:13px/1.5 var(--sans)}
+.editing [data-path]{outline:1px dashed #9db497;outline-offset:3px;cursor:text}
+.editing [data-path]:hover{background:#f6faf3}
+.editing [data-path]:focus{outline:2px solid var(--leaf);background:#fffbea}
+.editing .foot{padding-bottom:140px}
+@media print{.bar{display:none}}
