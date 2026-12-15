@@ -19,7 +19,7 @@
     '<meta name="viewport" content="width=device-width, initial-scale=1">',
     '<meta name="robots" content="noindex, nofollow, noimageindex">',
     "<title>讓山海間的味道流動｜寫給八桑安文化健康站</title>",
-    '<meta name="claude:search" content="寧埔國小寫給八桑安文化健康站負責人與照服員的長篇報導式網頁，介紹 Salimpo 孩子的野菜計畫從哪裡來、這幾年怎麼發展、2027 年 1 到 6 月要做什麼、長輩在計畫裡的位置，最後邀請站上一起規劃。大照片配圖說，可列印成 A4；在 claude.ai 上可以直接點文字修改並儲存。類似專題報導或合作邀請。">',
+    '<meta name="claude:search" content="寧埔國小寫給八桑安文化健康站負責人與照服員的長篇報導式網頁，介紹 Salimpo 孩子的野菜計畫從哪裡來、這幾年怎麼發展、2027 年 1 到 6 月要做什麼，以及一起走的夥伴。大照片配圖說，可列印成 A4。在 claude.ai 上可以直接點文字修改並儲存。類似專題報導或合作邀請。">',
     '<link rel="preconnect" href="https://fonts.googleapis.com">',
     '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>',
     '<link href="https://fonts.googleapis.com/css2?family=Iansui&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">',
