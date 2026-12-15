@@ -12,7 +12,7 @@
 
   const GITHUB_EDIT_URL = "https://github.com/laierin615/salimpo-dateng-story/edit/main/story.json";
   const DRAFT_KEY = "salimpo-story-draft-v2";
-  const TEXT_TYPES = new Set(["p", "h2", "h3", "years", "months", "say"]);
+  const TEXT_TYPES = new Set(["p", "h2", "h3", "years", "months", "say", "aside"]);
 
   const HEAD_META = [
     '<meta charset="utf-8">',
@@ -52,6 +52,9 @@
         return editableText("h3", path + ".text", block.text);
       case "say":
         return editableText("blockquote", path + ".text", block.text, 'class="say"');
+      case "aside":
+        return '<div class="aside">' + editableText("p", path + ".text", block.text) +
+          "<figure>" + photo(block) + editableText("figcaption", path + ".cap", block.cap) + "</figure></div>";
       case "years":
         return '<ol class="years">' + block.items.map((item, index) => {
           const itemPath = `${path}.items.${index}`;

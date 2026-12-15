@@ -54,6 +54,12 @@ h3{font-size:18px;font-weight:700;margin:1.6em 0 .2em;letter-spacing:.03em}
 .months dt{color:var(--leaf);font-weight:700}
 .months dd{margin:0}
 
+/* 文字旁配直式照片 */
+.aside{display:grid;grid-template-columns:minmax(0,1fr) 200px;gap:0 28px;align-items:start;margin:1.6em 0 1.4em}
+.aside p{margin:0}
+.aside figure{margin:6px 0 0}
+.aside img{width:100%;height:auto}
+.aside figcaption{margin-top:7px}
 /* 孩子的一句話 */
 .say{font-family:var(--hand);color:var(--leaf);font-size:31px;line-height:1.6;margin:1em 0 1.1em;padding-left:22px;border-left:3px solid var(--kamamit)}
 
@@ -88,6 +94,8 @@ h3{font-size:18px;font-weight:700;margin:1.6em 0 .2em;letter-spacing:.03em}
   .books img{height:150px}
   .years li,.months div{grid-template-columns:1fr;gap:2px}
   .pair{gap:22px}
+  .aside{grid-template-columns:1fr;gap:16px}
+  .aside figure{max-width:62%}
   .say{font-size:25px}
   .last{font-size:26px}
 }
@@ -114,6 +122,7 @@ h3{font-size:18px;font-weight:700;margin:1.6em 0 .2em;letter-spacing:.03em}
   h2{font-size:20pt;margin:1.4em 0 .4em;break-after:avoid}
   h3{font-size:11pt;break-after:avoid}
   .years li,.months div,.q li{break-inside:avoid;padding:7px 0}
+  .aside{grid-template-columns:minmax(0,1fr) 40mm;gap:0 7mm;break-inside:avoid}
   .say{font-size:17pt}
   .invite{padding:12mm 9mm;margin-top:20px;break-inside:avoid}
   .q li{padding-left:2em}
