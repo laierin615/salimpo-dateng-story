@@ -72,7 +72,7 @@ h3{font-size:18px;font-weight:700;margin:1.6em 0 .2em;letter-spacing:.03em}
 .map li>div{position:absolute;width:max-content;line-height:1.55;letter-spacing:.01em}
 .map li p{margin:0;font-size:15px}
 .map b{font-size:18px;margin-right:6px}
-.map em{display:inline-block;margin-top:3px;padding:0 8px;border-radius:4px;background:#ffcf7a;color:#3b2a05;font-style:normal;font-weight:700;font-size:14px}
+.map em{font-style:normal;font-size:13px;color:#c3d3dc}
 .map .s0>i{left:68.2%;top:61.5%;background:#3f9a4f}.map .s0>div{left:calc(82.6% + 7px);top:calc(61.5% - 15px)}
 .map .s1>i{left:10.5%;top:67.9%}.map .s1>div{right:calc(100% + 11px);top:calc(67.9% - 15px);text-align:right}
 .map .s2>i{left:33.4%;top:33.8%}.map .s2>div{right:calc(100% + 11px);top:calc(33.8% - 15px);text-align:right}
@@ -125,7 +125,7 @@ h3{font-size:18px;font-weight:700;margin:1.6em 0 .2em;letter-spacing:.03em}
   .sea{height:calc(min(96vw,400px) + 112px)}
   .map{height:min(96vw,400px);left:78px;top:90px;transform:none}
   .map li p{font-size:13.5px}
-  .map em{font-size:13px;padding:0 6px}
+  .map em{font-size:12px}
   .map b{font-size:16px}
   .map .s0 b,.map .s1 b,.map .s2 b{display:block;margin:0}
   .map .s1>div,.map .s2>div{right:calc(100% + 5px)}
@@ -162,7 +162,8 @@ h3{font-size:18px;font-weight:700;margin:1.6em 0 .2em;letter-spacing:.03em}
   .months .route{break-inside:avoid}
   .sea{height:106mm}
   .map{height:78mm;top:22mm;left:50%;transform:translateX(-50%)}
-  .map li p,.map em{font-size:9pt}
+  .map li p{font-size:9pt}
+  .map em{font-size:8pt}
   .map b{font-size:11pt}
   .map .leaf{display:none}.map .still{display:block}
   .route .cap{font-size:8.8pt;margin-top:5px}
