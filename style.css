@@ -54,6 +54,34 @@ h3{font-size:18px;font-weight:700;margin:1.6em 0 .2em;letter-spacing:.03em}
 .months dt{color:var(--leaf);font-weight:700}
 .months dd{margin:0}
 
+/* 5 月：臺灣環島路線動畫 */
+.months .route{grid-column:1/-1;margin-top:14px}
+.months .route div{display:block;padding:0;border:0}
+.sea{position:relative;height:560px;overflow:hidden;border-radius:6px;background:#0d3a52;color:#fff}
+.map{position:absolute;top:94px;left:50%;height:440px;aspect-ratio:368/680;transform:translateX(-50%)}
+.map svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.map .land{fill:#3d8352;stroke:#d9f0da;stroke-opacity:.7;stroke-width:1.2;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.map .wave,.map .line,.map .lead{fill:none;stroke:#fff;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.map .wave{stroke-opacity:.26;stroke-width:2}
+.map .lead{stroke-opacity:.55;stroke-width:1.2}
+.map .line{stroke-width:2.5;stroke-dasharray:7 6}
+.map .line.under{stroke:#0a3550;stroke-opacity:.45;stroke-width:6;stroke-dasharray:none}
+.map .still{display:none}
+.map ul{list-style:none;margin:0;padding:0}
+.map li>i{position:absolute;width:16px;height:16px;margin:-8px;border:4px solid #fff;border-radius:50%;background:#d9472f}
+.map li>div{position:absolute;width:max-content;line-height:1.55;letter-spacing:.01em}
+.map li p{margin:0;font-size:15px}
+.map b{font-size:18px;margin-right:6px}
+.map em{display:inline-block;margin-top:3px;padding:0 8px;border-radius:4px;background:#ffcf7a;color:#3b2a05;font-style:normal;font-weight:700;font-size:14px}
+.map .s0>i{left:68.2%;top:61.5%;background:#3f9a4f}.map .s0>div{left:calc(82.6% + 7px);top:calc(61.5% - 15px)}
+.map .s1>i{left:10.5%;top:67.9%}.map .s1>div{right:calc(100% + 11px);top:calc(67.9% - 15px);text-align:right}
+.map .s2>i{left:33.4%;top:33.8%}.map .s2>div{right:calc(100% + 11px);top:calc(33.8% - 15px);text-align:right}
+.map .s3>i{left:75.2%;top:7.1%}.map .s3>div{left:75.2%;bottom:calc(100% + 7px);transform:translateX(-50%);text-align:center}
+.map .s1 b,.map .s2 b{margin-right:6px}
+.route .cap{font-size:14px;line-height:1.7;color:var(--mute);margin:9px 0 0}
+@media screen and (max-width:350px){.route .map{height:270px;left:70px}.route .map li p{font-size:12px}.route .map b{font-size:14px}}
+@media (prefers-reduced-motion:reduce){.map .leaf{display:none}.map .still{display:block}}
+
 /* 文字旁配直式照片 */
 .aside{display:grid;grid-template-columns:minmax(0,1fr) 200px;gap:0 28px;align-items:start;margin:1.6em 0 1.4em}
 .aside p{margin:0}
@@ -94,6 +122,14 @@ h3{font-size:18px;font-weight:700;margin:1.6em 0 .2em;letter-spacing:.03em}
   .books img{height:150px}
   .years li,.months div{grid-template-columns:1fr;gap:2px}
   .pair{gap:22px}
+  .sea{height:calc(min(96vw,400px) + 112px)}
+  .map{height:min(96vw,400px);left:78px;top:90px;transform:none}
+  .map li p{font-size:13.5px}
+  .map em{font-size:13px;padding:0 6px}
+  .map b{font-size:16px}
+  .map .s0 b,.map .s1 b,.map .s2 b{display:block;margin:0}
+  .map .s1>div,.map .s2>div{right:calc(100% + 5px)}
+  .map .s0>div{left:calc(82.6% + 4px)}
   .aside{grid-template-columns:1fr;gap:16px}
   .aside figure{max-width:62%}
   .say{font-size:25px}
@@ -123,12 +159,19 @@ h3{font-size:18px;font-weight:700;margin:1.6em 0 .2em;letter-spacing:.03em}
   h3{font-size:11pt;break-after:avoid}
   .years li,.months div,.q li{break-inside:avoid;padding:7px 0}
   .aside{grid-template-columns:minmax(0,1fr) 40mm;gap:0 7mm;break-inside:avoid}
+  .months .route{break-inside:avoid}
+  .sea{height:106mm}
+  .map{height:78mm;top:22mm;left:50%;transform:translateX(-50%)}
+  .map li p,.map em{font-size:9pt}
+  .map b{font-size:11pt}
+  .map .leaf{display:none}.map .still{display:block}
+  .route .cap{font-size:8.8pt;margin-top:5px}
   .say{font-size:17pt}
   .invite{padding:12mm 9mm;margin-top:20px;break-inside:avoid}
   .q li{padding-left:2em}
   .q li::before{top:7px}
-  .close{padding-top:18px}
-  .last{font-size:22pt}
+  .close{padding-top:14px;padding-bottom:0}
+  .last{font-size:22pt;margin-top:.7em}
   .foot{font-size:8.5pt;padding:0;margin-top:22px}
   .foot p:first-child{padding-top:8px}
   .story{padding-top:10px}
